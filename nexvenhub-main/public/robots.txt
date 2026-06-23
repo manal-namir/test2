@@ -1,0 +1,27 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /auth
+Disallow: /choisir-role
+Disallow: /reset-password
+Disallow: /verifier-email
+Disallow: /profile
+Disallow: /notifications
+Disallow: /billets
+Disallow: /paiement/
+Disallow: /messages
+Disallow: /parametres
+Disallow: /admin/
+
+Sitemap: https://nexvenhub.com/sitemap.xml

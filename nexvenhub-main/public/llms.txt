@@ -1,0 +1,18 @@
+# NexvenHub
+
+> La plateforme tout-en-un pour créer, organiser, monétiser et découvrir des événements : marketplace de prestataires, billetterie, IA et outils intelligents.
+
+NexvenHub réunit organisateurs, prestataires et participants autour d'un même espace : création d'événements, réservation de prestataires (DJ, traiteurs, photographes, lieux…), vente de billets, soirées géolocalisées et outils alimentés par l'IA.
+
+## Pages
+
+- [Accueil](/): Présentation de NexvenHub et de ses fonctionnalités principales.
+- [Marketplace des prestataires](/marketplace): Trouver et réserver des prestataires événementiels.
+- [Soirées & événements](/parties): Carte des soirées, concerts, festivals et événements près de chez vous.
+- [Créer un événement](/events/create): Lancer et configurer un nouvel événement.
+- [Installer l'application](/install): Installer NexvenHub en PWA sur mobile et desktop.
+
+## Optional
+
+- [Détail d'un prestataire](/marketplace/example): Exemple de fiche prestataire (page dynamique).
+- [Détail d'un événement](/events/example): Exemple de page d'événement (page dynamique).

@@ -1,0 +1,303 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* NexvenHub — Ultra premium editorial design system */
+
+@layer base {
+  :root {
+    --background: 240 7% 6%;
+    --foreground: 0 0% 100%;
+
+    --card: 240 8% 11%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 240 8% 11%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Orange — signature accent */
+    --primary: 25 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 25 100% 60%;
+    --primary-deep: 22 100% 42%;
+
+    --secondary: 240 8% 15%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 240 8% 15%;
+    --muted-foreground: 0 0% 55%;
+
+    --accent: 25 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+
+    --border: 240 6% 14%;
+    --input: 240 8% 15%;
+    --ring: 25 100% 50%;
+
+    --radius: 1.25rem;
+
+    /* Brand surfaces */
+    --surface: 240 8% 11%;
+    --surface-warm: 240 8% 15%;
+    --surface-deep: 240 7% 4%;
+
+    /* Premium gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(25 100% 50% / 0.92), hsl(20 100% 55% / 0.85), hsl(15 95% 50% / 0.8));
+    --gradient-warm: linear-gradient(180deg, hsl(240 8% 11%), hsl(240 7% 6%));
+    --gradient-coral: linear-gradient(135deg, hsl(25 100% 50%), hsl(22 100% 55%) 60%, hsl(20 100% 45%));
+    --gradient-mesh: radial-gradient(at 20% 20%, hsl(25 100% 50% / 0.15) 0px, transparent 50%),
+                     radial-gradient(at 80% 0%, hsl(25 100% 50% / 0.08) 0px, transparent 50%),
+                     radial-gradient(at 0% 80%, hsl(25 100% 50% / 0.12) 0px, transparent 50%);
+    --gradient-text: linear-gradient(135deg, hsl(25 100% 55%) 0%, hsl(25 100% 50%) 50%, hsl(20 100% 50%) 100%);
+    --gradient-dark: linear-gradient(180deg, hsl(240 8% 9%), hsl(240 7% 4%));
+
+    /* Premium shadows */
+    --shadow-card: 0 8px 20px hsl(0 0% 0% / 0.4);
+    --shadow-elevated: 0 12px 32px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 4px 12px hsl(25 100% 50% / 0.5);
+    --shadow-soft: 0 4px 10px hsl(25 100% 50% / 0.4);
+    --shadow-luxe: 0 8px 20px hsl(0 0% 0% / 0.4), 0 0 0 1px hsl(0 0% 100% / 0.04) inset;
+
+    /* Transitions */
+    --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-luxe: cubic-bezier(0.16, 1, 0.3, 1);
+
+    --sidebar-background: 240 8% 7%;
+    --sidebar-foreground: 0 0% 55%;
+    --sidebar-primary: 25 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 8% 15%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 240 6% 14%;
+    --sidebar-ring: 25 100% 50%;
+  }
+
+  .dark {
+    --background: 240 7% 6%;
+    --foreground: 0 0% 100%;
+
+    --card: 240 8% 11%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 240 8% 11%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 25 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 25 100% 60%;
+    --primary-deep: 22 100% 42%;
+
+    --secondary: 240 8% 15%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 240 8% 15%;
+    --muted-foreground: 0 0% 55%;
+
+    --accent: 25 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+
+    --border: 240 6% 14%;
+    --input: 240 8% 15%;
+    --ring: 25 100% 50%;
+
+    --surface: 240 8% 11%;
+    --surface-warm: 240 8% 15%;
+    --surface-deep: 240 7% 4%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(25 100% 50% / 0.92), hsl(20 100% 55% / 0.85), hsl(15 95% 50% / 0.8));
+    --gradient-warm: linear-gradient(180deg, hsl(240 8% 11%), hsl(240 7% 6%));
+    --gradient-coral: linear-gradient(135deg, hsl(25 100% 50%), hsl(22 100% 55%) 60%, hsl(20 100% 45%));
+    --gradient-mesh: radial-gradient(at 20% 20%, hsl(25 100% 50% / 0.15) 0px, transparent 50%),
+                     radial-gradient(at 80% 0%, hsl(25 100% 50% / 0.08) 0px, transparent 50%),
+                     radial-gradient(at 0% 80%, hsl(25 100% 50% / 0.12) 0px, transparent 50%);
+    --gradient-text: linear-gradient(135deg, hsl(25 100% 55%) 0%, hsl(25 100% 50%) 50%, hsl(20 100% 50%) 100%);
+    --gradient-dark: linear-gradient(180deg, hsl(240 8% 9%), hsl(240 7% 4%));
+
+    --shadow-card: 0 8px 20px hsl(0 0% 0% / 0.4);
+    --shadow-elevated: 0 12px 32px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 4px 12px hsl(25 100% 50% / 0.5);
+    --shadow-soft: 0 4px 10px hsl(25 100% 50% / 0.4);
+    --shadow-luxe: 0 8px 20px hsl(0 0% 0% / 0.4), 0 0 0 1px hsl(0 0% 100% / 0.04) inset;
+
+    --sidebar-background: 240 8% 7%;
+    --sidebar-foreground: 0 0% 55%;
+    --sidebar-primary: 25 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 8% 15%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 240 6% 14%;
+    --sidebar-ring: 25 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "ss01", "cv11", "cv02";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    min-width: 0;
+  }
+
+  /* Prevent Radix overlays from changing page width when locking scroll.
+     Higher specificity is required because react-remove-scroll injects !important styles at runtime. */
+  html body[data-scroll-locked][data-scroll-locked] {
+    margin-right: 0 !important;
+    padding-right: 0 !important;
+    overflow: visible !important;
+    overflow-x: hidden !important;
+    --removed-body-scroll-bar-size: 0px !important;
+  }
+
+  html .width-before-scroll-bar,
+  html .right-scroll-bar-position {
+    margin-right: 0 !important;
+    right: 0 !important;
+  }
+
+  #root {
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+    font-feature-settings: "ss01", "ss02";
+  }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.2);
+    color: hsl(var(--primary-deep, var(--primary)));
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .font-serif-display {
+    font-family: 'Fraunces', 'Plus Jakarta Sans', serif;
+    font-feature-settings: "ss01", "ss02";
+  }
+  .bg-gradient-hero {
+    background-image: var(--gradient-hero);
+  }
+  .bg-gradient-warm {
+    background-image: var(--gradient-warm);
+  }
+  .bg-gradient-coral {
+    background-image: var(--gradient-coral);
+  }
+  .bg-gradient-mesh {
+    background-image: var(--gradient-mesh);
+  }
+  .bg-gradient-dark {
+    background-image: var(--gradient-dark);
+  }
+  .text-gradient {
+    background-image: var(--gradient-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  .shadow-luxe {
+    box-shadow: var(--shadow-luxe);
+  }
+  .glass {
+    background: hsl(var(--card) / 0.7);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border: 1px solid hsl(var(--border) / 0.6);
+  }
+  .dark .glass {
+    background: hsl(var(--card) / 0.55);
+    border: 1px solid hsl(0 0% 100% / 0.08);
+    box-shadow: 0 1px 0 hsl(0 0% 100% / 0.04) inset;
+  }
+  .glass-dark {
+    background: hsl(var(--surface-deep) / 0.5);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border: 1px solid hsl(0 0% 100% / 0.08);
+  }
+  .noise {
+    position: relative;
+  }
+  .noise::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.035;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .hover-lift {
+    transition: transform 0.5s var(--ease-luxe), box-shadow 0.5s var(--ease-luxe);
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+  }
+  .animate-shimmer {
+    background-size: 200% 100%;
+    animation: shimmer 8s linear infinite;
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Keep Leaflet map panes/controls below Radix dialogs/popovers (z-50) */
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 1 !important;
+}
+.leaflet-container {
+  z-index: 0;
+}
+
